@@ -42,5 +42,6 @@ TODO: add C4 diagram(s)
 | [pywis-pubsub](https://github.com/wmo-im/pywis-pubsub) | Publish, Subscribe, Download | MQTT, GeoJSON |WIGOS Node, GOFC|
 | [pywis-topics](https://github.com/wmo-im/pywis-topics) | Publish, Subscribe | MQTT|WTH|
 | [pywiscat](https://github.com/wmo-im/pywiscat)|WIS2 GDC client, KPIs|WCMP2|GDC|
+| [wigos2box](https://github.com/World-Meteorological-Organization/wigosbox)|WIGOS Node Reference Implementation|WMDR2|WIS2 Node|
 | [wis2box](https://docs.wis2box.wis.wmo.int)|WIS2 Node reference implementation|WIS2 core (all)|WIS2 Node|
 | [wmo-resource-catalogue](https://github.com/wmo-im/wmo-resource-cstalogue)|WMO Resource Catalogue Reference Implementation|OGC API, WMDR2|GOFC|
