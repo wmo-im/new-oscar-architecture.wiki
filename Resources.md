@@ -3,7 +3,10 @@
 
 # Architecture
 
-TODO: add C4 diagram(s)
+<a href="https://github.com/wmo-im/new-oscar-architecture/blob/main/architecture/c4.container-option-1.png"><img alt="WIGOS Metadata System C4 component diagram" src="https://github.com/wmo-im/new-oscar-architecture/blob/main/architecture/c4.container-option-1.png?raw=true" width="800"/></a>
+
+<a href="https://github.com/wmo-im/new-oscar-architecture/blob/main/architecture/c4.container-option-2.png"><img alt="WIGOS Metadata System C4 component diagram" src="https://github.com/wmo-im/new-oscar-architecture/blob/main/architecture/c4.container-option-2.png?raw=true" width="800"/></a>
+
 
 # Specifications
 - WIGOS Metadata Record (WMDR2)
