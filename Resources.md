@@ -1,12 +1,13 @@
-# Documentation
-
+- [Architecture](#architecture)
+- [Specifications](#specifications)
+- [Deployments](#deployments)
+- [Software](#software)
 
 # Architecture
 
 <a href="https://github.com/wmo-im/new-oscar-architecture/blob/main/architecture/c4.container-option-1.png"><img alt="WIGOS Metadata System C4 component diagram" src="https://github.com/wmo-im/new-oscar-architecture/blob/main/architecture/c4.container-option-1.png?raw=true" width="800"/></a>
 
 <a href="https://github.com/wmo-im/new-oscar-architecture/blob/main/architecture/c4.container-option-2.png"><img alt="WIGOS Metadata System C4 component diagram" src="https://github.com/wmo-im/new-oscar-architecture/blob/main/architecture/c4.container-option-2.png?raw=true" width="800"/></a>
-
 
 # Specifications
 - WIGOS Metadata Record (WMDR2)
@@ -20,16 +21,13 @@
 - WIS2 Monitoring Events (WME)
   - [specification](https://wmo-im.github.io/wis2-monitoring-events) ([working area](https://github.com/wmo-im/wis2-monitoring-events))
 
-
-## Deployments
+# Deployments
 
 | Component | URL | Software | Contact | Notes |
 |-----------|---|---|------|-------|
 |Global Observing Facility Catalogue | https://wmo-resource-catalogue.wis2dev.io/collections/wigos-observing-facility-metadata | [wmo-resource-catalogue](https://github.com/wmo-im/wmo-resource-cstalogue) |@tomkralidis        | TBD    |
 |WIGOS Node | TBD | TBD | TBD | TBD |
 |WIGOS Portal | TBD | TBD | TBD | TBD |
-
-
 
 # Software
 
