@@ -44,7 +44,7 @@
 | [pywmdr](https://github.com/wmo-im/pywcmp)|Observing facility metadata validation, WMDR1 migration|WMDR2|GOFC|
 | [pywis-pubsub](https://github.com/wmo-im/pywis-pubsub) | Publish-Subscribe, Download | MQTT, GeoJSON |WIGOS Node, GOFC|
 | [pywis-topics](https://github.com/wmo-im/pywis-topics) | Publish-Subscribe | MQTT|WTH|
-| [pywiscat](https://github.com/wmo-im/pywiscat)|WIS2 GDC client, KPIs|WCMP2|GOFC|
+| [pywmocat](https://github.com/wmo-im/pywmocat)|WIGOS GOFC client|WMDR2|GOFC|
 | [wigosbox](https://github.com/World-Meteorological-Organization/wigosbox)|WIGOS Node Reference Implementation|WMDR2|WIGOS Node|
 | [wis2box](https://docs.wis2box.wis.wmo.int)|WIS2 Node reference implementation|WIS2 core (all)|WIS2 Node|
 | [wmo-resource-catalogue](https://github.com/wmo-im/wmo-resource-catalogue)|WMO Resource Catalogue Reference Implementation|OGC API, WMDR2|GOFC|
