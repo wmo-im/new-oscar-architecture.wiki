@@ -25,7 +25,7 @@
 
 | Component | URL | Software | Contact | Notes |
 |-----------|---|---|------|-------|
-|Global Observing Facility Catalogue | https://wmo-resource-catalogue.wis2dev.io/collections/wigos-observing-facility-metadata | [wmo-resource-catalogue](https://github.com/wmo-im/wmo-resource-cstalogue) |@tomkralidis        | TBD    |
+|Global Observing Facility Catalogue | https://wmo-resource-catalogue.labs.wis2dev.io/collections/wigos-observing-facility-metadata | [wmo-resource-catalogue](https://github.com/wmo-im/wmo-resource-cstalogue) |@tomkralidis        | TBD    |
 |WIGOS Node | TBD | TBD | TBD | TBD |
 |WIGOS Portal | TBD | TBD | TBD | TBD |
 
