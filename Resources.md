@@ -44,5 +44,5 @@
 | [pywis-topics](https://github.com/wmo-im/pywis-topics) | Publish-Subscribe | MQTT|WTH|
 | [pywmocat](https://github.com/wmo-im/pywmocat)|WIGOS GOFC client|WMDR2|GOFC|
 | [wigosbox](https://github.com/World-Meteorological-Organization/wigosbox)|WIGOS Node Reference Implementation|WMDR2|WIGOS Node|
-| [wis2box](https://docs.wis2box.wis.wmo.int)|WIS2 Node reference implementation|WIS2 core (all)|WIS2 Node|
+| [wis2box](https://docs.wis2box.wis.wmo.int)|WIS2 Node Reference Implementation|WIS2 core (all)|WIS2 Node|
 | [wmo-resource-catalogue](https://github.com/wmo-im/wmo-resource-catalogue)|WMO Resource Catalogue Reference Implementation|OGC API, WMDR2|GOFC|
